@@ -1,0 +1,47 @@
+{
+  "as_delivered": {
+    "scenario": "as_delivered",
+    "validation_ok": true,
+    "errors": [],
+    "warnings": [],
+    "max_psi": 0.0402,
+    "major_drift_sensors": [],
+    "moderate_drift_sensors": [],
+    "mean_pred_rul": 74.72453523959308,
+    "tiers": {
+      "Low": 64,
+      "Medium": 15,
+      "High": 14,
+      "Critical": 7
+    },
+    "action": "none"
+  },
+  "s11_offset": {
+    "scenario": "s11_offset",
+    "validation_ok": true,
+    "errors": [],
+    "warnings": [],
+    "max_psi": 6.0787,
+    "major_drift_sensors": [
+      "s11"
+    ],
+    "moderate_drift_sensors": [],
+    "mean_pred_rul": 72.98893882151013,
+    "tiers": {
+      "Low": 64,
+      "High": 15,
+      "Medium": 11,
+      "Critical": 10
+    },
+    "action": "investigate sensor"
+  },
+  "s4_missing": {
+    "scenario": "s4_missing",
+    "validation_ok": false,
+    "errors": [
+      "missing or non-numeric values: {'s4': 262}"
+    ],
+    "warnings": [],
+    "action": "batch rejected; fix data feed"
+  }
+}

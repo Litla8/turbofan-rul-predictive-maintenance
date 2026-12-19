@@ -1,0 +1,42 @@
+# Central configuration for the turbofan RUL project.
+# Paths are relative to the project root.
+
+paths:
+  raw_dir: data/raw/CMaps
+  processed_dir: data/processed
+  models_dir: models
+  reports_dir: reports
+
+# Which C-MAPSS subsets to use. FD001 is the simplest (1 operating condition,
+# 1 fault mode) and is our starting point; FD002-FD004 are later experiments.
+datasets: [FD001]
+
+# Business decision parameters (see docs/01_problem_brief.md)
+decision:
+  rul_unit: cycles
+  maintenance_lead_time_cycles: 15   # time needed to plan and schedule an inspection
+  failure_window_cycles: 30          # "will fail within N cycles" classification label
+  risk_tiers:                        # predicted RUL thresholds (cycles)
+    critical: 15
+    high: 30
+    medium: 60
+  policy_trigger_rul: 30            # schedule maintenance when smoothed predicted RUL <= this (= entering High tier)
+  tier_hysteresis: 5                 # cycles past a boundary before an engine is downgraded
+  smooth_window: 5                   # rolling median over the last N predictions
+  cost:
+    unnecessary_inspection: 1        # relative cost of a planned intervention
+    missed_failure: 10               # engine fails before maintenance can happen
+    wasted_life_per_cycle: 0.01      # value of unused life (100 cycles = one intervention)
+
+# Feature engineering (see notebooks/01_eda.ipynb, section 10)
+features:
+  windows: [5, 10, 20]      # trailing windows in cycles (past data only)
+  baseline_cycles: 10       # engine's own early-life reference
+
+# Modelling
+target:
+  rul_cap: 125                       # piece-wise linear RUL cap (justified in EDA)
+
+split:
+  validation_fraction: 0.2           # share of TRAIN engines held out for validation
+  random_seed: 42

@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+notebooks/
+tests/
+docs/
+reports/figures/
+.git/
+models/lstm_*.pt

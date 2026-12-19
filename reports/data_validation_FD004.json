@@ -1,0 +1,119 @@
+{
+  "subset": "FD004",
+  "passed": true,
+  "train": {
+    "subset": "FD004",
+    "split": "train",
+    "n_rows": 61249,
+    "n_units": 249,
+    "checks": [
+      {
+        "name": "schema",
+        "passed": true,
+        "detail": "26 expected columns in order"
+      },
+      {
+        "name": "no_missing_values",
+        "passed": true,
+        "detail": "0 missing cells"
+      },
+      {
+        "name": "no_duplicate_unit_cycle",
+        "passed": true,
+        "detail": "0 duplicated (unit, cycle) pairs"
+      },
+      {
+        "name": "cycles_start_at_1_and_contiguous",
+        "passed": true,
+        "detail": "all units ok"
+      },
+      {
+        "name": "unit_ids_1_to_n",
+        "passed": true,
+        "detail": "249 units, ids 1..249"
+      },
+      {
+        "name": "all_values_finite",
+        "passed": true,
+        "detail": "0 non-finite values"
+      }
+    ],
+    "constant_columns": [],
+    "passed": true
+  },
+  "test": {
+    "subset": "FD004",
+    "split": "test",
+    "n_rows": 41214,
+    "n_units": 248,
+    "checks": [
+      {
+        "name": "schema",
+        "passed": true,
+        "detail": "26 expected columns in order"
+      },
+      {
+        "name": "no_missing_values",
+        "passed": true,
+        "detail": "0 missing cells"
+      },
+      {
+        "name": "no_duplicate_unit_cycle",
+        "passed": true,
+        "detail": "0 duplicated (unit, cycle) pairs"
+      },
+      {
+        "name": "cycles_start_at_1_and_contiguous",
+        "passed": true,
+        "detail": "all units ok"
+      },
+      {
+        "name": "unit_ids_1_to_n",
+        "passed": true,
+        "detail": "248 units, ids 1..248"
+      },
+      {
+        "name": "all_values_finite",
+        "passed": true,
+        "detail": "0 non-finite values"
+      },
+      {
+        "name": "rul_file_matches_test_units",
+        "passed": true,
+        "detail": "248 test units, 248 RUL rows"
+      }
+    ],
+    "constant_columns": [],
+    "passed": true
+  },
+  "train_cycles_per_unit": {
+    "count": 249.0,
+    "mean": 246.0,
+    "std": 73.1,
+    "min": 128.0,
+    "25%": 190.0,
+    "50%": 234.0,
+    "75%": 290.0,
+    "max": 543.0
+  },
+  "test_cycles_per_unit": {
+    "count": 248.0,
+    "mean": 166.2,
+    "std": 91.6,
+    "min": 19.0,
+    "25%": 102.0,
+    "50%": 153.5,
+    "75%": 218.5,
+    "max": 486.0
+  },
+  "test_true_rul": {
+    "count": 248.0,
+    "mean": 86.6,
+    "std": 54.6,
+    "min": 6.0,
+    "25%": 36.0,
+    "50%": 88.0,
+    "75%": 126.8,
+    "max": 195.0
+  }
+}

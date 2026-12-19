@@ -1,0 +1,174 @@
+{
+  "subset": "FD001",
+  "oof_rmse_capped": 9.304354742716141,
+  "shap": {
+    "top_features": {
+      "s11_delta_base": 11.66,
+      "s4_delta_base": 7.429,
+      "cycle_feat": 4.857,
+      "s15_delta_base": 3.291,
+      "s12_delta_base": 3.001,
+      "s9_delta_base": 2.75,
+      "s14_delta_base": 2.103,
+      "s21_delta_base": 2.045,
+      "s8_delta_base": 1.926,
+      "s13_delta_base": 1.417,
+      "s2_mean_10": 1.169,
+      "s21_mean_10": 1.005,
+      "s17_mean_10": 0.99,
+      "s20_delta_base": 0.89,
+      "s7_delta_base": 0.784
+    },
+    "by_sensor": {
+      "s11": 13.232,
+      "s4": 9.517,
+      "engine age": 4.857,
+      "s15": 4.613,
+      "s21": 4.056,
+      "s9": 4.037,
+      "s12": 4.0,
+      "s14": 3.373,
+      "s8": 2.62,
+      "s3": 2.357,
+      "s13": 2.203,
+      "s2": 2.181,
+      "s17": 2.125,
+      "s20": 1.931,
+      "s7": 1.86
+    },
+    "by_family": {
+      "change from baseline": 38.685,
+      "rolling mean": 13.101,
+      "engine age": 4.857,
+      "slope": 3.171,
+      "rolling std": 2.436,
+      "lag difference": 0.603,
+      "current value": 0.109
+    },
+    "expected_value": 86.8278263704644
+  },
+  "anomaly": {
+    "features": [
+      "s2_mean_10",
+      "s3_mean_10",
+      "s4_mean_10",
+      "s7_mean_10",
+      "s8_mean_10",
+      "s9_mean_10",
+      "s11_mean_10",
+      "s12_mean_10",
+      "s13_mean_10",
+      "s14_mean_10",
+      "s15_mean_10",
+      "s17_mean_10",
+      "s20_mean_10",
+      "s21_mean_10"
+    ],
+    "threshold": 0.5637945243924859,
+    "false_alarm_rate_rul_gt_150": 0.0,
+    "alarm_rate_rul_le_30": 0.9903225806451613,
+    "engines_detected": 20,
+    "engines": 20,
+    "detection_lead_cycles_median": 54.5,
+    "detection_lead_cycles_min": 24.0,
+    "detection_lead_cycles_max": 149.0
+  },
+  "tiers": {
+    "config": {
+      "critical": 15,
+      "high": 30,
+      "medium": 60,
+      "hysteresis": 5,
+      "smooth_window": 5
+    },
+    "changes_per_engine_raw": 6.22,
+    "changes_per_engine_smoothed": 3.02,
+    "min_changes_possible": 3.0,
+    "tier_vs_true_rul_row_share": {
+      "Critical": {
+        "\u226415": 0.978,
+        "16-30": 0.022,
+        "31-60": 0.0,
+        ">60": 0.0
+      },
+      "High": {
+        "\u226415": 0.209,
+        "16-30": 0.745,
+        "31-60": 0.046,
+        ">60": 0.0
+      },
+      "Medium": {
+        "\u226415": 0.0,
+        "16-30": 0.133,
+        "31-60": 0.811,
+        ">60": 0.056
+      },
+      "Low": {
+        "\u226415": 0.0,
+        "16-30": 0.0,
+        "31-60": 0.039,
+        ">60": 0.961
+      }
+    }
+  },
+  "policy": {
+    "cost_config": {
+      "lead_time": 15,
+      "missed_failure": 10,
+      "planned_maintenance": 1,
+      "wasted_life_per_cycle": 0.01
+    },
+    "best": {
+      "threshold": 28.0,
+      "engines": 100.0,
+      "missed_failures": 0.0,
+      "missed_rate": 0.0,
+      "mean_wasted_cycles": 9.89,
+      "cost_per_engine": 1.0989000000000002
+    },
+    "fixed_age_best": {
+      "age": 112.0,
+      "missed_rate": 0.0,
+      "mean_wasted_cycles": 79.31,
+      "cost_per_engine": 1.7931
+    },
+    "sensitivity": [
+      {
+        "missed_failure_cost": 5,
+        "best_threshold": 28.0,
+        "missed_rate": 0.0,
+        "mean_wasted_cycles": 9.89,
+        "cost_per_engine": 1.0989000000000002,
+        "fixed_age_best_cost": 1.7538,
+        "fixed_age_best_age": 120.0
+      },
+      {
+        "missed_failure_cost": 10,
+        "best_threshold": 28.0,
+        "missed_rate": 0.0,
+        "mean_wasted_cycles": 9.89,
+        "cost_per_engine": 1.0989000000000002,
+        "fixed_age_best_cost": 1.7931,
+        "fixed_age_best_age": 112.0
+      },
+      {
+        "missed_failure_cost": 20,
+        "best_threshold": 28.0,
+        "missed_rate": 0.0,
+        "mean_wasted_cycles": 9.89,
+        "cost_per_engine": 1.0989000000000002,
+        "fixed_age_best_cost": 1.7931,
+        "fixed_age_best_age": 112.0
+      },
+      {
+        "missed_failure_cost": 50,
+        "best_threshold": 28.0,
+        "missed_rate": 0.0,
+        "mean_wasted_cycles": 9.89,
+        "cost_per_engine": 1.0989000000000002,
+        "fixed_age_best_cost": 1.7931,
+        "fixed_age_best_age": 112.0
+      }
+    ]
+  }
+}

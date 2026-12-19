@@ -1,0 +1,135 @@
+{
+  "subset": "FD001",
+  "passed": true,
+  "train": {
+    "subset": "FD001",
+    "split": "train",
+    "n_rows": 20631,
+    "n_units": 100,
+    "checks": [
+      {
+        "name": "schema",
+        "passed": true,
+        "detail": "26 expected columns in order"
+      },
+      {
+        "name": "no_missing_values",
+        "passed": true,
+        "detail": "0 missing cells"
+      },
+      {
+        "name": "no_duplicate_unit_cycle",
+        "passed": true,
+        "detail": "0 duplicated (unit, cycle) pairs"
+      },
+      {
+        "name": "cycles_start_at_1_and_contiguous",
+        "passed": true,
+        "detail": "all units ok"
+      },
+      {
+        "name": "unit_ids_1_to_n",
+        "passed": true,
+        "detail": "100 units, ids 1..100"
+      },
+      {
+        "name": "all_values_finite",
+        "passed": true,
+        "detail": "0 non-finite values"
+      }
+    ],
+    "constant_columns": [
+      "setting_3",
+      "s1",
+      "s5",
+      "s10",
+      "s16",
+      "s18",
+      "s19"
+    ],
+    "passed": true
+  },
+  "test": {
+    "subset": "FD001",
+    "split": "test",
+    "n_rows": 13096,
+    "n_units": 100,
+    "checks": [
+      {
+        "name": "schema",
+        "passed": true,
+        "detail": "26 expected columns in order"
+      },
+      {
+        "name": "no_missing_values",
+        "passed": true,
+        "detail": "0 missing cells"
+      },
+      {
+        "name": "no_duplicate_unit_cycle",
+        "passed": true,
+        "detail": "0 duplicated (unit, cycle) pairs"
+      },
+      {
+        "name": "cycles_start_at_1_and_contiguous",
+        "passed": true,
+        "detail": "all units ok"
+      },
+      {
+        "name": "unit_ids_1_to_n",
+        "passed": true,
+        "detail": "100 units, ids 1..100"
+      },
+      {
+        "name": "all_values_finite",
+        "passed": true,
+        "detail": "0 non-finite values"
+      },
+      {
+        "name": "rul_file_matches_test_units",
+        "passed": true,
+        "detail": "100 test units, 100 RUL rows"
+      }
+    ],
+    "constant_columns": [
+      "setting_3",
+      "s1",
+      "s5",
+      "s10",
+      "s16",
+      "s18",
+      "s19"
+    ],
+    "passed": true
+  },
+  "train_cycles_per_unit": {
+    "count": 100.0,
+    "mean": 206.3,
+    "std": 46.3,
+    "min": 128.0,
+    "25%": 177.0,
+    "50%": 199.0,
+    "75%": 229.2,
+    "max": 362.0
+  },
+  "test_cycles_per_unit": {
+    "count": 100.0,
+    "mean": 131.0,
+    "std": 53.6,
+    "min": 31.0,
+    "25%": 88.8,
+    "50%": 133.5,
+    "75%": 164.2,
+    "max": 303.0
+  },
+  "test_true_rul": {
+    "count": 100.0,
+    "mean": 75.5,
+    "std": 41.8,
+    "min": 7.0,
+    "25%": 32.8,
+    "50%": 86.0,
+    "75%": 112.2,
+    "max": 145.0
+  }
+}
