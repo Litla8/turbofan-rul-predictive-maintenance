@@ -1,5 +1,7 @@
 # Turbofan Engine Remaining Useful Life (RUL) Prediction
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://turbofan-rul-predictive-maintenance.streamlit.app/)
+
 An end-to-end predictive-maintenance system built on NASA's C-MAPSS turbofan degradation data.
 It estimates how many operating cycles each engine has left, flags abnormal sensor behaviour,
 and turns those estimates into a **stable, ranked maintenance queue**. A Streamlit dashboard and a FastAPI endpoint serve it.
@@ -13,7 +15,7 @@ and turns those estimates into a **stable, ranked maintenance queue**. A Streaml
 
 *Simulated data and scenario cost assumptions. This shows what the method can do, not realised savings.
 
-**Live demo:** https://<your-app>.streamlit.app · deployment guide: [docs/07_deploy_streamlit_cloud.md](docs/07_deploy_streamlit_cloud.md)
+**Live demo:** [turbofan-rul-predictive-maintenance.streamlit.app](https://turbofan-rul-predictive-maintenance.streamlit.app/) · deployment guide: [docs/07_deploy_streamlit_cloud.md](docs/07_deploy_streamlit_cloud.md)
 
 ## Dashboard
 **Fleet overview**: engines by risk tier, predicted RUL per engine, recent alerts
